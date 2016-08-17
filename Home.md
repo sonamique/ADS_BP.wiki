@@ -12,8 +12,9 @@ This project was motivated by the need for hardware for the acquisition of the b
 * opto-isolated USB port .
 * Allows RC filtering of input signals (optional)
 * Leads' shielding amplifier (optional)
+* CMRR-90dB at 60Hz
+* Programmable gain: 1  
 
 
-##SCHEMATIC 
 
 
